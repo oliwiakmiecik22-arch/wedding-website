@@ -1,79 +1,73 @@
-# Kasia & Jake — Wedding Website
+# Wedding Website
 
-Responsywne zaproszenie ślubne przygotowane w React, Vite i TypeScript na podstawie dostarczonego projektu oraz assetów z Figmy.
+A personalised, responsive digital wedding invitation designed and developed for a private client.
 
-## Funkcje
+## Project overview
 
-- animowane otwarcie koperty;
-- responsywna strona zaproszenia;
-- aktywny zegar odliczający dni, godziny, minuty i sekundy;
-- sekcje ceremonii i przyjęcia;
-- rozwijana sekcja „Other details” zgodna z projektem;
-- rozbudowany RSVP na podstawie dostarczonego dokumentu;
-- integracja RSVP z prywatnym Google Sheet przez Google Apps Script;
-- obsługa klawiatury i `prefers-reduced-motion`;
-- konfiguracja gotowa do Vercel.
+The project was a client commission. The website combines a digital invitation with practical information for guests, a live countdown and an RSVP form.
 
-## Typografia i assety
+## My role
 
-Strona używa rodzin wskazanych bezpośrednio w projekcie Figma:
+I was responsible for the design and development of the website, working with the client's requirements and refining the result through feedback and revisions.
 
-- `Estonia` — nagłówki kaligraficzne;
-- `Gowun Batang` — tekst główny i accordion;
-- `BatangChe` — odliczanie oraz daty;
-- `Antic Didone` — nazwiska w hero.
+## Design and features
 
-Zdjęcia są dołączone w oryginalnych plikach PNG, bez kompresowania ich do niskiej jakości WebP.
+- Animated envelope opening
+- Responsive invitation layout with photography and typography based on the Figma design
+- Live wedding countdown
+- Ceremony and reception information
+- Expandable additional information
+- RSVP integration with a private Google Sheet through Google Apps Script
+- Keyboard support and reduced-motion preferences
 
-## Uruchomienie
+## AI-assisted development
+
+I used AI extensively to support implementation and revisions. My role was to communicate requirements, evaluate the generated results and refine the website to match the intended design.
+
+## Learnings
+
+I learned to communicate design and functional requirements to AI more precisely, evaluate generated results and refine my instructions when necessary. I also gained practical experience in translating a visual design into a functional website.
+
+## Technologies
+
+React, TypeScript, Vite, CSS, Figma, Google Apps Script, Google Sheets and Vercel.
+
+## Typography and assets
+
+The Figma design specifies Estonia for calligraphic headings, Gowun Batang for body text and expandable sections, BatangChe for the countdown and dates, and Antic Didone for the hero names. Photography is included in original PNG format.
+
+## Local setup
 
 ```bash
 npm install
 npm run dev
 ```
 
-Build produkcyjny:
+Production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Dane ślubu
+Wedding configuration, including the countdown date and time zone, is stored in `src/config/wedding.ts`.
 
-Wszystkie najważniejsze dane znajdują się w:
+## RSVP setup
 
-```text
-src/config/wedding.ts
-```
-
-Docelowa data i godzina odliczania to `19 June 2027, 15:00` w strefie `Europe/Warsaw`.
-
-## Google Sheets
-
-Instrukcja krok po kroku znajduje się w:
-
-```text
-google-apps-script/SETUP.md
-```
-
-Kod do wklejenia do Apps Script:
-
-```text
-google-apps-script/Code.gs
-```
-
-Po wdrożeniu skryptu dodaj adres Web App do `.env`:
+Follow the instructions in `google-apps-script/SETUP.md` and use `google-apps-script/Code.gs` for the Apps Script implementation. After deploying the script, configure the web app URL in `.env`:
 
 ```env
 VITE_GOOGLE_APPS_SCRIPT_URL=https://script.google.com/macros/s/.../exec
 ```
 
-## Vercel
+## Vercel deployment
 
-1. Zaimportuj repozytorium do Vercel.
-2. Framework preset: **Vite**.
-3. Build command: `npm run build`.
-4. Output directory: `dist`.
-5. Dodaj `VITE_GOOGLE_APPS_SCRIPT_URL` w Environment Variables.
-6. Wykonaj deployment.
+1. Import the repository into Vercel.
+2. Select the Vite framework preset.
+3. Set the build command to `npm run build` and the output directory to `dist`.
+4. Configure `VITE_GOOGLE_APPS_SCRIPT_URL` in the environment variables.
+5. Deploy.
+
+## Project status
+
+Client project. Obtain permission before sharing client photographs or personal event information in additional portfolio materials.
