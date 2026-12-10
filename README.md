@@ -8,7 +8,7 @@ The project was a client commission. The website combines a digital invitation w
 
 ## My role
 
-I was responsible for the design and development of the website, working with the client's requirements and refining the result through feedback and revisions.
+I developed the website using the supplied Figma design and assets, working with the client’s requirements and refining the result through feedback and revisions.
 
 ## Design and features
 
@@ -70,4 +70,4 @@ VITE_GOOGLE_APPS_SCRIPT_URL=https://script.google.com/macros/s/.../exec
 
 ## Project status
 
-Client project. Obtain permission before sharing client photographs or personal event information in additional portfolio materials.
+Client project. This repository contains client-specific material. Obtain permission before sharing photographs or personal event information in additional portfolio materials. A separate fictional demonstration should remain unpublished until reviewed.
